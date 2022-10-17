@@ -1,1 +1,1 @@
-L<g.png|<img src=g.png>>
+L<g.png|/<iframe src=g.png></iframe><g.png>/>
